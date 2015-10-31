@@ -1,5 +1,5 @@
 If you want to add some logic in your app, you should define a script file with following functions:
-* ASMBOOT – this function will be run after all media loading finished. 
+* [ASMBOOT](#asmboot) – this function will be run after all media loading finished. 
 * ONSCR – this function will run on screen change. 
 
 Also bitASM provides you public API (case-sensitive):
