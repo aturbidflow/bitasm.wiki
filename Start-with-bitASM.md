@@ -9,4 +9,4 @@ To start a bitASM app you just should use a [boilerplate from repo](https://gith
 
 ### Restrictions
 * Your app should contain at least one screen except 0x0 – it should have address 0x00000001 and will be shown after the media loaded.
-* Every image and audio inside body will be preloaded. If you are using images for templates – use ximg tag instead (See [xImg](/aturbidflow/bitasm/wiki/API#ximg))
+* Every image and audio inside body will be preloaded. If you are using images for templates – use ximg tag instead (See [xImg](/aturbidflow/bitasm/wiki/API#ximg)). For audios just do not set preload attribute.
