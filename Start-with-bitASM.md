@@ -1,5 +1,5 @@
 ## Template:
-To start a bitASM app you just should use a boilerplate from repo. No backend needed. 
+To start a bitASM app you just should use a [boilerplate from repo](https://github.com/aturbidflow/bitasm). No backend needed. 
 
 ### BitASM template has following sections:
 * Usual html <head> section, where you link you styles and scripts
