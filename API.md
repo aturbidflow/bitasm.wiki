@@ -91,50 +91,81 @@ _API_
 `LSTNTAG (tagName, eventType, handler)`
 
 Add an event listener to dynamically created elements selecting them by tag.
-eventType
+
+### eventType
 “click”,”onload”, etc. 
-LSTNCLS
-API
-LSTNTAG (className, eventType, handler)
+
+## LSTNCLS
+_API_
+
+`LSTNTAG (className, eventType, handler)`
+
 Add an event listener to dynamically created elements selecting them by className.
-eventType
+
+### eventType
 “click”,”onload”, etc.
-MAP
-API
-MAP (array, handler)
+
+## MAP
+_API_
+
+`MAP (array, handler)`
+
 Simple mapping function. Takes each element in array and modify it with specified handler.
-MAPRET
-API
-MAPRET(array,handler)
+
+## MAPRET
+_API_
+
+`MAPRET(array,handler)`
+
 Another type of mapping function. Returns new array where each element is a an element of given array modified with specified handler.
-ONSCR
-Defined
-function ONSCR(screenNum){ … }
+
+## ONSCR
+_Defined_
+
+`function ONSCR(screenNum){ … }`
+
 This function will run every time screen is changed. Receives a screen number (parsed (x) from “addr0x0xxxxxxx”).
-SCR
-API
-SCR (screenNum)
+
+## SCR
+_API_
+
+`SCR (screenNum)`
+
 Changes current screen to the specified.
-SCRBACK
-API
-SCRBACK (event)
+
+## SCRBACK
+_API_
+
+`SCRBACK (event)`
+
 Receives an event object, because usually uses in onclick=”SCRBACK(event)”
-SND
-API
-SND(soundNum)
+
+## SND
+_API_
+
+`SND(soundNum)`
+
 Plays a sound defined at address 0x3%soundNum%
-SYSSND
-API
-SYSSND(soundNum)
+
+## SYSSND
+_API_
+
+`SYSSND(soundNum)`
+
 Plays a system sound.
-List of System Sounds
-0)	Information
-1)	Warning
-2)	Error
-3)	Critical Error (Red Screen of Death Sound)
-WAIT
-API
-WAIT(callback)
+
+### List of System Sounds
+0.	Information
+1.	Warning
+2.	Error
+3.	Critical Error (Red Screen of Death Sound)
+
+## WAIT
+_API_
+
+`WAIT(callback)`
+
 Function that timeout the callback for a second by default.
-Other functions
+
+## Other functions
 A lot of functions hidden inside of the framework, but you do not need them.
