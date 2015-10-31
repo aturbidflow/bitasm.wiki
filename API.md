@@ -4,20 +4,20 @@ If you want to add some logic in your app, you should define a script file with 
 
 Also bitASM provides you public API (case-sensitive):
 * [D](#d) – is short-hand alias for console.log
-* [GETBYCLS](#getbycls) – returns set of elements by class name
-* [GETBYTAG](#getbytag) – returns set of elements by tag name
-* [GETBYID](#getbyid) – returns an element by ID
+* [GETBYCLS](#getbycls) – returns a set of elements by a class name
+* [GETBYTAG](#getbytag) – returns a set of elements by a tag name
+* [GETBYID](#getbyid) – returns an element by the ID
 * [ERR](#err) – throws a bitASM error.
-* [LSTNTAG](#lstntag) – add event listener to new elements by tag
-* [LSTNCLS](#lstncls) – add events listener to new elements by class
-* [MAP](#map) – simple asynchronous  array map function
-* [MAPRET](#mapret) – synchronous array map function, that return a new array
+* [LSTNTAG](#lstntag) – add event listeners to new elements by a tag name
+* [LSTNCLS](#lstncls) – add event listeners to new elements by a class name
+* [MAP](#map) – a simple asynchronous array map function
+* [MAPRET](#mapret) – a synchronous array map function, that return a new array
 * [SCR](#scr) – function to show a specified screen
 * [SCRBACK](#scrback) – function to show previous screen from a stack
 * [SND](#snd) – plays a specified sound
 * [SYSSND](#syssnd) – plays a specified system sound
-* [WAIT](#wait) – run callback with timeout
-* [ALRT](#alrt) – an object that manipulates bitASM alert dialog system
+* [WAIT](#wait) – run the callback with timeout
+* [ALRT](#alrt) – an object that manipulates the bitASM alert dialog system
 
 # Functions and other
 Every function name is case-sensitive.
@@ -160,14 +160,14 @@ Plays a system sound.
 ## WAIT
 _API_
 
-`WAIT(callback)`
+`WAIT(callback[, timeout = 1000])`
 
 Function that timeout the callback for a second by default.
 
 ## XIMG
 _Idea_
 
-<ximg src="" ...></ximg>
+`<ximg src="" ...></ximg>`
 
 An element for images in templates. Will be automatically replaced by img element on screen build. Implemented to prevent images src preload when it contains variables.
 
