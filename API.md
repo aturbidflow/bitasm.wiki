@@ -155,10 +155,7 @@ _API_
 Plays a system sound.
 
 ### List of System Sounds
-0.	Information
-1.	Warning
-2.	Error
-3.	Critical Error (Red Screen of Death Sound)
+0 - Information, 1 - Warning, 2 - Error, 3 - Critical Error (Red Screen of Death Sound)
 
 ## WAIT
 _API_
