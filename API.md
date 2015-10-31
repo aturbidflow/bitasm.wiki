@@ -24,46 +24,72 @@ Every function name is case-sensitive.
 
 ## ALRT
 _API Object_
+
 `ALRT.show(color, data, callback, onshow)`
+
 `ALRT.hide()`
 
-ASMBOOT
-Defined
-function ASMBOOT(){ … }
+## ASMBOOT
+_Defined_
+
+`function ASMBOOT(){ … }`
+
 Runs after all media loaded and a current screen shown.
-D
-API
-D (arg, [arg, …])
+
+## D
+_API_
+
+`D (arg, [arg, …])`
+
 Short-hand alias for console.log. Use for debug.
-ERR
-API
-ERR (code,data)
+
+## ERR
+_API_
+
+`ERR (code,data)`
+
 Powerful and useful function. Has two way of using:
-1)	If code is started from “0” – throws a system exception.
-2)	In other hand throws an exceptions found in 0x90000XXX, where XXX is the code.
-Code
+1. If code is started from “0” – throws a system exception.
+2. In other hand throws an exceptions found in 0x90000XXX, where XXX is the code.
+
+### Code
 Codes structure:
-XYZ
-X is a type. If “0” it processed as a system exception. System exceptions is build-in and cannot be modified. See List of System Exceptions.
-Y is a state. 0 – unknown\information, 1 – warning, 2 – error, 3 – critical. State “critical” breaks all app into the Red Screen of Death.
-Z is a serial number of an error. 
-Data
+
+**XYZ**
+
+**X** is a type. If “0” it processed as a system exception. System exceptions is build-in and cannot be modified. See List of System Exceptions.
+**Y** is a state. 0 – unknown\information, 1 – warning, 2 – error, 3 – critical. State “critical” breaks all app into the Red Screen of Death.
+**Z** is a serial number of an error. 
+
+### Data
 Some data used in message. For system errors see List of System Exceptions.
-GETBYCLS
-API
-GETBYCLS (className [,parentElement])
+
+## GETBYCLS
+_API_
+
+`GETBYCLS (className [,parentElement])`
+
 Returns a set of elements with class matching the search. Second parameter could be an element, where bitASM should search. If it is empty, document element will be used.
-GETBYID
-API
-GETBYID(id)
+
+## GETBYID
+_API_
+
+`GETBYID(id)`
+
 Returns an element with matching id.
-GETBYTAG
-API
-GETBYTAG(tagName [,parentElement]
+
+## GETBYTAG
+_API_
+
+`GETBYTAG(tagName [,parentElement]`
+
 Returns a set of elements with tag name matching the search. Second parameter could be an element, where bitASM should search. If it is empty, document element will be used.
-LSTNTAG
-API
-LSTNTAG (tagName, eventType, handler)
+
+## LSTNTAG
+_API_
+
+`LSTNTAG (tagName, eventType, handler)`
+
 Add an event listener to dynamically created elements selecting them by tag.
 eventType
 “click”,”onload”, etc. 
