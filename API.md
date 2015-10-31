@@ -164,5 +164,12 @@ _API_
 
 Function that timeout the callback for a second by default.
 
+## XIMG
+_Idea_
+
+<ximg src="" ...></ximg>
+
+An element for images in templates. Will be automatically replaced by img element on screen build. Implemented to prevent images src preload when it contains variables.
+
 ## Other functions
 A lot of functions hidden inside of the framework, but you do not need them.
