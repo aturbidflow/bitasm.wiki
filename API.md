@@ -1,23 +1,23 @@
 If you want to add some logic in your app, you should define a script file with following functions:
 * [ASMBOOT](#asmboot) – this function will be run after all media loading finished. 
-* ONSCR – this function will run on screen change. 
+* [ONSCR](#onscr) – this function will run on screen change. 
 
 Also bitASM provides you public API (case-sensitive):
-* D – is short-hand alias for console.log
-* GETBYCLS – returns set of elements by class name
-* GETBYTAG – returns set of elements by tag name
-* GETBYID – returns an element by ID
-* ERR – throws a bitASM error.
-* LSTNTAG – add event listener to new elements by tag
-* LSTNCLS – add events listener to new elements by class
-* MAP – simple asynchronous  array map function
-* MAPRET – synchronous array map function, that return a new array
-* SCR – function to show a specified screen
-* SCRBACK – function to show previous screen from a stack
-* SND – plays a specified sound
-* SYSSND – plays a specified system sound
-* WAIT – run callback with timeout
-* ALRT – an object that manipulates bitASM alert dialog system
+* [D](#d) – is short-hand alias for console.log
+* [GETBYCLS](#getbycls) – returns set of elements by class name
+* [GETBYTAG](#getbytag) – returns set of elements by tag name
+* [GETBYID](#getbyid) – returns an element by ID
+* [ERR](#err) – throws a bitASM error.
+* [LSTNTAG](#lstntag) – add event listener to new elements by tag
+* [LSTNCLS](#lstncls) – add events listener to new elements by class
+* [MAP](#map) – simple asynchronous  array map function
+* [MAPRET](#mapret) – synchronous array map function, that return a new array
+* [SCR](#scr) – function to show a specified screen
+* [SCRBACK](#scrback) – function to show previous screen from a stack
+* [SND](#snd) – plays a specified sound
+* [SYSSND](#syssnd) – plays a specified system sound
+* [WAIT](#wait) – run callback with timeout
+* [ALRT](#alrt) – an object that manipulates bitASM alert dialog system
 
 # Functions and other
 Every function name is case-sensitive.
