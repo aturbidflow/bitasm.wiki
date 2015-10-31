@@ -8,5 +8,5 @@ To start a bitASM app you just should use a [boilerplate from repo](https://gith
 * `<div class=”memory”>` - everything inside this block will be hidden.
 
 ### Restrictions
-* Your app should contain at least one screen expect 0x0 – it should have address 0x00000001 and will be shown after the media loaded.
+* Your app should contain at least one screen except 0x0 – it should have address 0x00000001 and will be shown after the media loaded.
 *Every image and audio inside body will be preloaded. If you are using images for templates – use ximg tag instead (See xImg)
