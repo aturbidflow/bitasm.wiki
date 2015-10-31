@@ -1,5 +1,6 @@
 # bitASM
 Most useless framework you ever tried
+
 Specifications for v.0.1.0x
 ## What is it?
 bitASM is a JavaScript framework, that implements the Bit Design paradigm.
