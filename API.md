@@ -169,7 +169,7 @@ _Idea_
 
 `<ximg src="" ...></ximg>`
 
-An element for images in templates. Will be automatically replaced by img element on screen build. Implemented to prevent images src preload when it contains variables.
+An element for images in templates. Will be automatically replaced by an img element on screen build. Implemented to prevent images src preload when it contains variables.
 
 ## Other functions
-A lot of functions hidden inside of the framework, but you do not need them.
+A lot of functions hidden inside the framework, but you do not need them.
