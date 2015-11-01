@@ -5,6 +5,7 @@ All data in bitASM app divided in parts:
 * Screen and ROM – your HTML document.
 * Code – bitASM JS and your app’s scripts
 * Data – asmDB
+
 And, separately, your and bitASM css files.
 
 ## Addresses
