@@ -20,4 +20,5 @@ In its turn HTML is divided to the screen and ROM. The screen div contains data 
 * Templates – 0x20000000 - 0x29999999
 * Sounds – 0x30000000 - 0x39999999
 * Custom Errors – 0x90000000 - 0x99999999
+
 Addresses 0x40000000 – 0x89999999 are reserved for future. If you need this addresses – use them with caution.
