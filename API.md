@@ -91,7 +91,7 @@ _Defined_
 
 `LOADSTEP (currentLoadedElements, totalElementsToLoad)`
 
-Function runs everytime media is loaded. Use to update your progress bar or something. Not neccessary to define, has a default implementation: searchs for element with ID "loading-state" and sets its content to "Loading.. (XX%)" 
+Function runs everytime media is loaded. Use to update your progress bar or something. Not neccessary to define, has a default implementation: searches for the element with ID "loading-state" and sets its content to "Loading.. (XX%)"
 
 ## LSTNTAG
 _API_
