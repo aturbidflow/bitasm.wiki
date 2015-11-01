@@ -50,11 +50,11 @@ Just define a pager, define a screen inside and a template inside the screen and
 
 Using:
 
-`<div class=”pager” data=”%asmDB-path%” data-perpage=”%itemsPerPage%>
+    <div class=”pager” data=”%asmDB-path%” data-perpage=”%itemsPerPage%>
 	<div class=”scr-some” id=”addr0x000000XX”>
 		<div class=”template tmpl-Y” data-vars=”%JSON%”></div>
 	</div>
-</div>`
+    </div>
 
 Attention! Templates in pager is not fully functional because it can contains another templates inside. You can pass data to template only by data-vars.
 
