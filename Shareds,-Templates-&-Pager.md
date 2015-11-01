@@ -22,6 +22,7 @@ Classes “min-X” and “max-Y” provides a selection from data given to repe
 
 ### IF-classes
 There are two types of if-classes could be used in templates.
+
 1. `If-%var%` and `if-not-%var%`. Use with Boolean values or for checking emptiness of value.
 2. `If-%var%-%val%` and `if-not-%var%-%val%`. Use for comparing variable with value.
 
