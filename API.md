@@ -1,6 +1,7 @@
 If you want to add some logic in your app, you should define a script file with following functions:
 * [ASMBOOT](#asmboot) – this function will be run after all media loading finished. 
 * [ONSCR](#onscr) – this function will run on screen change. 
+* [LOADSTEP](#loadstep) - this function runs on loading state update
 
 Also bitASM provides you public API (case-sensitive):
 * [D](#d) – is short-hand alias for console.log
@@ -84,6 +85,13 @@ _API_
 `GETBYTAG(tagName [,parentElement]`
 
 Returns a set of elements with tag name matching the search. Second parameter could be an element, where bitASM should search. If it is empty, document element will be used.
+
+## LOADSTEP
+_Defined_
+
+`LOADSTEP (currentLoadedElements, totalElementsToLoad)`
+
+Function runs everytime media is loaded. Use to update your progress bar or something. Not neccessary to define, has a default implementation: searchs for element with ID "loading-state" and sets its content to "Loading.. (XX%)" 
 
 ## LSTNTAG
 _API_
