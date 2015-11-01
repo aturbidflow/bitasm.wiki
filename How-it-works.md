@@ -1,11 +1,10 @@
-BitASM takes all care about routing and “memory” manipulations if you use a basic structure. 
+BitASM takes all care about the routing and “memory” manipulations if you use a basic structure.
 
 ## Basic structure
-All data in bitASM app splits in this parts:
+All data in bitASM app divided in parts:
 * Screen and ROM – your HTML document.
 * Code – bitASM JS and your app’s scripts
-* Data – asmDB.js
-
+* Data – asmDB
 And, separately, your and bitASM css files.
 
 ## Addresses
